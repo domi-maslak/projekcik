@@ -2,3 +2,5 @@ to
 jest
 tylko
 test
+
+To jest linia testowa w nowym branchu
